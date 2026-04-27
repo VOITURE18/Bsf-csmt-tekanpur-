@@ -1,0 +1,287 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSF Polytechnic Institute CSMT, Tekanpur</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                    },
+                    colors: {
+                        bsf: {
+                            green: '#1a472a',
+                            light: '#2d6a4f',
+                            gold: '#d4af37',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Styles for smooth animations */
+        .fade-in {
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(26, 71, 42, 0.8), rgba(26, 71, 42, 0.9)), url('https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-bsf-green text-white fixed w-full z-50 top-0 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-bsf-green font-bold text-xl shadow-md">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <span class="font-serif font-bold text-xl tracking-wider block">BSF POLYTECHNIC</span>
+                        <span class="text-xs text-bsf-gold font-semibold tracking-widest">CSMT TEKANPUR</span>
+                    </div>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-6 items-center">
+                    <a href="#home" class="hover:text-bsf-gold transition">Home</a>
+                    <a href="#about" class="hover:text-bsf-gold transition">About Us</a>
+                    <a href="#courses" class="hover:text-bsf-gold transition">Courses</a>
+                    <a href="#facilities" class="hover:text-bsf-gold transition">Facilities</a>
+                    <a href="#teachers" class="hover:text-bsf-gold transition">Faculty</a>
+                    <a href="#placements" class="hover:text-bsf-gold transition">Placements</a>
+                    <a href="#contact" class="bg-bsf-gold text-bsf-green px-5 py-2 rounded-md font-bold hover:bg-yellow-500 transition">Contact</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-white hover:text-bsf-gold focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-bsf-light pb-4 px-4 shadow-inner">
+            <a href="#home" class="block py-2 text-sm hover:text-bsf-gold">Home</a>
+            <a href="#about" class="block py-2 text-sm hover:text-bsf-gold">About Us</a>
+            <a href="#courses" class="block py-2 text-sm hover:text-bsf-gold">Courses</a>
+            <a href="#facilities" class="block py-2 text-sm hover:text-bsf-gold">Facilities</a>
+            <a href="#teachers" class="block py-2 text-sm hover:text-bsf-gold">Faculty</a>
+            <a href="#placements" class="block py-2 text-sm hover:text-bsf-gold">Placements</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white fade-in">
+            <span class="text-bsf-gold font-bold tracking-widest uppercase mb-4 block">Approved by AICTE | Affiliated to RGPV Bhopal</span>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight">Empowering Youth Through <br/>Quality Technical Education</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto text-gray-200">Established in 1988, a premier Technical Institute imparting world-class engineering education primarily for the wards of BSF personnel in a highly disciplined environment.</p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="#courses" class="bg-bsf-gold text-bsf-green px-8 py-3 rounded-md font-bold hover:bg-yellow-500 transition shadow-lg">View Courses</a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-bsf-green transition shadow-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-bsf-green mb-6">About The Institute</h2>
+                    <p class="text-gray-600 mb-4 leading-relaxed">
+                        BSF Polytechnic is a premier Technical Institute established in October 1988 with the prime objective of imparting quality technical education to the children of BSF personnel. This course is being run primarily for the wards of BSF personnel as a welfare measure.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        We envision our campus to reflect the ethos of innovation, entrepreneurship and dynamism of spirit. The institute is directly run under the management of BSF, thereby providing a top-class disciplined environment that instills utmost sincere responsibilities in our students.
+                    </p>
+                    
+                    <div class="bg-gray-50 border-l-4 border-bsf-gold p-6 rounded-r-lg shadow-sm">
+                        <h3 class="font-bold text-bsf-green mb-2"><i class="fa-solid fa-bullseye text-bsf-gold mr-2"></i> Our Mission</h3>
+                        <p class="text-sm text-gray-600">To achieve international standard of excellence with focus on quality education. To provide high quality and development service in Automobile and Mechanical Engineering.</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Students" class="rounded-lg shadow-md object-cover h-full w-full">
+                    <div class="grid grid-rows-2 gap-4">
+                        <div class="bg-bsf-green text-white p-6 rounded-lg shadow-md flex flex-col justify-center items-center text-center">
+                            <i class="fa-solid fa-medal text-4xl text-bsf-gold mb-3"></i>
+                            <h4 class="font-bold text-xl mb-1">35+ Years</h4>
+                            <p class="text-xs text-gray-200">Of Academic Excellence</p>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Engineering" class="rounded-lg shadow-md object-cover h-full w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-bsf-green mb-4">3-Year Diploma Courses</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Admission is conducted as per MP DTE norms. Candidates must pass class 10th of 10+2 pattern with minimum 35% marks in aggregate with Math and Science.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <!-- Automobile Engineering -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border-t-4 border-bsf-gold">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-3xl mb-6 shadow-inner">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Automobile Engineering</h3>
+                        <p class="text-gray-600 mb-6 text-sm">Focuses on vehicular dynamics, engine design, and automotive technologies. Students get hands-on experience at our training centers.</p>
+                        
+                        <div class="bg-gray-50 rounded-lg p-4">
+                            <h4 class="font-bold text-bsf-green mb-3 border-b pb-2">Seat Distribution (Total: 60)</h4>
+                            <div class="grid grid-cols-4 gap-2 text-center text-sm font-semibold">
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">Gen</span>30</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">ST</span>12</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">SC</span>10</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">OBC</span>08</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mechanical Engineering -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 border-t-4 border-bsf-green">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-gray-200 text-gray-700 rounded-full flex items-center justify-center text-3xl mb-6 shadow-inner">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Mechanical Engineering</h3>
+                        <p class="text-gray-600 mb-6 text-sm">Comprehensive curriculum covering mechanics, thermodynamics, and manufacturing. Prepares students for core industry roles.</p>
+                        
+                        <div class="bg-gray-50 rounded-lg p-4">
+                            <h4 class="font-bold text-bsf-green mb-3 border-b pb-2">Seat Distribution (Total: 60)</h4>
+                            <div class="grid grid-cols-4 gap-2 text-center text-sm font-semibold">
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">Gen</span>30</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">ST</span>12</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">SC</span>10</div>
+                                <div class="bg-white p-2 rounded shadow-sm"><span class="block text-gray-500 text-xs">OBC</span>08</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section (Including Hostel, Library, Anti-ragging) -->
+    <section id="facilities" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-bsf-green mb-4">Campus Facilities</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">State of the art Armed Force infrastructure and BSF facilities extended to the students within a well-guarded campus.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Hostel -->
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-bsf-green group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-bed"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-bsf-green text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Hostel Facilities</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-3">Hostel is available for the <strong>boys with 120 capacity</strong>. Hostel facility is also available for the <strong>girl students</strong> in a BSF guarded separate hostel compound, ensuring utmost safety.</p>
+                </div>
+
+                <!-- Library -->
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-bsf-green group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-blue-600 text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Rich Library</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-3">A well-equipped library stocked with the latest engineering textbooks, national & international journals, and digital resources to support the academic and research needs of our students.</p>
+                </div>
+
+                <!-- Anti-Ragging -->
+                <div class="bg-red-50 rounded-xl p-6 border border-red-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-red-600 group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-ban"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-red-600 text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Anti-Ragging Campus</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-3">We maintain an Armed Force culture with a strict disciplined environment. The institute has a strict <strong>Zero Tolerance Policy</strong> against ragging, ensuring a safe and blossoming environment.</p>
+                </div>
+
+                <!-- Workshops & Labs -->
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-bsf-green group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-wrench"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-yellow-600 text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-microscope"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Advanced Labs</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Highly well-equipped laboratories, workshops, computer facilities, and a seminar hall. Volkswagen group has set up a specialized training center on campus.</p>
+                </div>
+
+                <!-- Co-curricular -->
+                <div class="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-bsf-green group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-masks-theater"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-purple-600 text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-music"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Co-Curricular</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">A number of cultural activities are organized to bring out hidden talents, including the annual function "Sanskriti" and an annual athletic meet producing budding sportsmen.</p>
+                </div>
+                
+                 <!-- Security -->
+                 <div class="bg-gray-50 rounded-xl p-6 border border-gray-100 hover:shadow-xl transition relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 p-4 opacity-10 text-6xl text-bsf-green group-hover:scale-110 transition duration-500">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <div class="w-12 h-12 bg-bsf-green text-white rounded-lg flex items-center justify-center text-xl mb-4 shadow-md">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Secure Environment</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">The campus is completely well-guarded by BSF personnel 24/7, offering unmatched security and peace of mind for parents and students alike.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers / Faculty Section -->
+    <section id="teachers" class="py-20 bg-bsf-green text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-serif font-bold text-bsf-gold mb-4">Our Distinguished Faculty</h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">The institute leaves no stone unturned in moulding technicians through our highly ethical, knowledgeable and virtuous engineers.</p>
+            </div>
+
+            <div class="bg-bsf-light rounded-2xl p-8 max-w-4xl mx-auto shadow-2xl flex flex-col md:flex-row items-center gap-8 border 
